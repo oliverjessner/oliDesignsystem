@@ -1,5 +1,7 @@
 # oliDesignsystem
 
+[![oliDesignsystem demo showing typography controls, tabs, an export dialog and a switch between dark and light themes](portfolio/oliDesignsystem.gif)](portfolio/oliDesignsystem.gif)
+
 A calm, compact, CSS-first UI library for desktop tools, browser applications and editorial websites. One family: Comfortaa for UI/content, JetBrains Mono for technical data, independent semantic statuses and one product accent. Framework-independent HTML, CSS and vanilla ESM; no React, Tailwind, router or application state.
 
 ## Install
